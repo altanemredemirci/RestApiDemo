@@ -1,0 +1,30 @@
+@RestApiDemo_HostAddress = http://localhost:5271
+
+### GET all products
+GET {{RestApiDemo_HostAddress}}/api/products
+Accept: application/json
+
+### GET one product
+GET {{RestApiDemo_HostAddress}}/api/products/1
+Accept: application/json
+
+### CREATE a product
+POST {{RestApiDemo_HostAddress}}/api/products
+Content-Type: application/json
+
+{
+  "name": "Tablet",
+  "price": 300.00
+}
+
+### UPDATE a product
+PUT {{RestApiDemo_HostAddress}}/api/products/1
+Content-Type: application/json
+
+{
+  "name": "Super Laptop",
+  "price": 1800.00
+}
+
+### DELETE a product
+DELETE {{RestApiDemo_HostAddress}}/api/products/2
